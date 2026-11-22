@@ -1,5 +1,6 @@
 ---
 description: Sunucuda hiç olmayan, eklenmeyecek sistemler.
+hidden: true
 layout:
   width: wide
   title:
@@ -15,6 +16,10 @@ layout:
   metadata:
     visible: true
   tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
