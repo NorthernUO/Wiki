@@ -256,20 +256,12 @@
   * [Begging](oyun/beceriler/begging.md)
   * [Blacksmithing](oyun/beceriler/blacksmithing.md)
 
-## Uygulamalar
-
-* [Client](uygulamalar/client/README.md)
-  * [Başlangıç](uygulamalar/client/baslangic/README.md)
-    * [İndirme](uygulamalar/client/baslangic/indirme.md)
-    * [Yükleme](uygulamalar/client/baslangic/yukleme.md)
-    * [Giriş](uygulamalar/client/baslangic/giris.md)
-  * [Gereksinimler](uygulamalar/client/gereksinimler.md)
-  * [Hatalar](uygulamalar/client/hatalar.md)
-* [Macroman](uygulamalar/macroman.md)
-* [Ghost Mouse](uygulamalar/ghost-mouse.md)
-
 ## Web
 
 * [Giriş](web/giris.md)
 * [Kullanıcı](web/kullanici/README.md)
   * [Hesap](web/kullanici/hesap.md)
+
+## Uygulamalar
+
+* [Client](https://uosoft.gitbook.io/docs)
