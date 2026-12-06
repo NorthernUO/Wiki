@@ -9,6 +9,7 @@ layout:
   cover:
     visible: true
     size: full
+    mask: none
   title:
     visible: true
   description:
@@ -24,6 +25,8 @@ layout:
   tags:
     visible: true
   actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
@@ -49,4 +52,4 @@ Wiki alanındaki tüm bilgilendirmeler sunucu aktif olduğu süre boyunca deği�
 
 ## Diğer
 
-<table data-header-hidden data-header-sticky><thead><tr><th width="280"></th><th></th></tr></thead><tbody><tr><td>Skill Dummy</td><td><mark style="color:$danger;"><strong>YOK</strong></mark></td></tr><tr><td>Multi Client </td><td><strong>Bir PC'den Aynı anda </strong><mark style="color:red;"><strong>2</strong></mark><strong> Karakter oyunda olabilir</strong></td></tr><tr><td>Skill PH</td><td><mark style="color:$danger;"><strong>ZOR</strong></mark></td></tr><tr><td>Stat PH</td><td><mark style="color:$danger;"><strong>ZOR</strong></mark></td></tr></tbody></table>
+<table data-header-hidden data-header-sticky><thead><tr><th width="280"></th><th></th></tr></thead><tbody><tr><td>Skill Dummy</td><td><mark style="color:$danger;"><strong>YOK</strong></mark></td></tr><tr><td>Multi Client </td><td><strong>-</strong></td></tr><tr><td>Skill PH</td><td><mark style="color:$danger;"><strong>ZOR</strong></mark></td></tr><tr><td>Stat PH</td><td><mark style="color:$danger;"><strong>ZOR</strong></mark></td></tr></tbody></table>
